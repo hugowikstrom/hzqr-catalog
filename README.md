@@ -13,7 +13,7 @@ no API key.
 
     profiles/index.json          every profile: id, type, measurements, match signature
     profiles/<ID>/profile.json   codec, schema, dictionary versions
-    profiles/<ID>/ordbok-v1.bin  the dictionary itself
+    profiles/<ID>/dict-v1.bin    the dictionary itself
 
 | | |
 |---|---|
@@ -34,6 +34,12 @@ Families: catalog, certificate, checklist, contact, contract, credential, form, 
 that unpacks it once can decode any catalogue payload offline, forever, with
 no further network access. `catalog.tar.gz.sha256` carries its checksum.
 
+The JSON vocabulary is English throughout: a profile has `base`, `codec`,
+`schema`, `dictVersion` and `dictionaries`, and a schema is
+`{"fields": [{"name": …, "type": …}]}` with types `const`, `int`, `number`,
+`string`, `bool`, `enum`, `datetimeMin`, `decimal2`, `pattern`, `object`,
+`array`.
+
 The hzQR clients do this for you:
 
     hzqr-cli bundle            # C++
@@ -45,7 +51,7 @@ A decoder needs one profile, not the catalogue. Given a payload
 `HZ1:RB<ID>:…`, fetch:
 
     https://raw.githubusercontent.com/hugowikstrom/hzqr-catalog/main/profiles/<ID>/profile.json
-    https://raw.githubusercontent.com/hugowikstrom/hzqr-catalog/main/profiles/<ID>/ordbok-v1.bin
+    https://raw.githubusercontent.com/hugowikstrom/hzqr-catalog/main/profiles/<ID>/dict-v1.bin
 
 `profile.json` names the codec (`B` = brotli, `Z` = zstd), the declarative
 schema if the type has one, and which dictionary versions exist. Decode by
