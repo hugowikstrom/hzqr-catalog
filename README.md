@@ -25,7 +25,21 @@ no API key.
 
 Families: catalog, certificate, checklist, contact, contract, credential, form, inventory, invoice, log, manual, menu, payment, prescription, product, program, receipt, recipe, report, route, schedule, shipping, telemetry, ticket, warranty.
 
-## Using it
+## Getting the whole catalogue in one request
+
+    curl -LO https://raw.githubusercontent.com/hugowikstrom/hzqr-catalog/main/catalog.tar.gz
+    tar xzf catalog.tar.gz          # -> profiles/
+
+`catalog.tar.gz` (2.8 MB) is every profile and every dictionary. A decoder
+that unpacks it once can decode any catalogue payload offline, forever, with
+no further network access. `catalog.tar.gz.sha256` carries its checksum.
+
+The hzQR clients do this for you:
+
+    hzqr-cli bundle            # C++
+    python3 hzqr.py bundle     # Python
+
+## Using one profile at a time
 
 A decoder needs one profile, not the catalogue. Given a payload
 `HZ1:RB<ID>:…`, fetch:
