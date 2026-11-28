@@ -1,0 +1,32 @@
+{
+  "format": "hzqr-profile-1",
+  "base": "https://raw.githubusercontent.com/hugowikstrom/hzqr-catalog/main/profiles",
+  "id": "TA6NUO",
+  "slot": 64,
+  "type": "d064-fhir-xml",
+  "name": "d064-fhir-xml",
+  "description": "Slot 64: 408 training documents, mostly fhir-xml; serves 1 held-out kind(s): fhir-xml",
+  "codec": "B",
+  "schema": null,
+  "hasJsCodec": false,
+  "jsCodec": null,
+  "dictVersion": 1,
+  "structure": {
+    "kind": "none"
+  },
+  "trainingKinds": {
+    "fhir-xml": 397,
+    "fhir-json": 11
+  },
+  "servesKinds": [
+    "fhir-xml"
+  ],
+  "dictionaries": [
+    {
+      "version": 1,
+      "file": "dict-v1.bin",
+      "bytes": 32768
+    }
+  ],
+  "created": "2026-11-27"
+}

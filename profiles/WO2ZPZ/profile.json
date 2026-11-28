@@ -1,0 +1,31 @@
+{
+  "format": "hzqr-profile-1",
+  "base": "https://raw.githubusercontent.com/hugowikstrom/hzqr-catalog/main/profiles",
+  "id": "WO2ZPZ",
+  "slot": 66,
+  "type": "d066-web-placeholder-comment",
+  "name": "d066-web-placeholder-comment",
+  "description": "Slot 66: 14 training documents, mostly web-placeholder-comment; serves 1 held-out kind(s): web-placeholder-comment",
+  "codec": "B",
+  "schema": null,
+  "hasJsCodec": false,
+  "jsCodec": null,
+  "dictVersion": 1,
+  "structure": {
+    "kind": "none"
+  },
+  "trainingKinds": {
+    "web-placeholder-comment": 14
+  },
+  "servesKinds": [
+    "web-placeholder-comment"
+  ],
+  "dictionaries": [
+    {
+      "version": 1,
+      "file": "dict-v1.bin",
+      "bytes": 18417
+    }
+  ],
+  "created": "2026-11-27"
+}

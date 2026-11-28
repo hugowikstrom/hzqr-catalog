@@ -1,0 +1,31 @@
+{
+  "format": "hzqr-profile-1",
+  "base": "https://raw.githubusercontent.com/hugowikstrom/hzqr-catalog/main/profiles",
+  "id": "H5D36D",
+  "slot": 65,
+  "type": "d065-web-gbfs",
+  "name": "d065-web-gbfs",
+  "description": "Slot 65: 1 training documents, mostly web-gbfs; serves 1 held-out kind(s): web-gbfs",
+  "codec": "B",
+  "schema": null,
+  "hasJsCodec": false,
+  "jsCodec": null,
+  "dictVersion": 1,
+  "structure": {
+    "kind": "none"
+  },
+  "trainingKinds": {
+    "web-gbfs": 1
+  },
+  "servesKinds": [
+    "web-gbfs"
+  ],
+  "dictionaries": [
+    {
+      "version": 1,
+      "file": "dict-v1.bin",
+      "bytes": 32768
+    }
+  ],
+  "created": "2026-11-27"
+}
